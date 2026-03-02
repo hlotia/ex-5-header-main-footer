@@ -1,0 +1,43 @@
+html {
+    font-family: "bc-civitas", sans-serif;
+}
+
+
+
+body, h1, h2, h3, p {
+    margin: 0;
+}
+
+
+h1 {
+    font-size: 40px;
+    font-family: "lafleur", sans-serif;
+}
+
+h2, h3 {
+    font-size: 25px;
+    font-family: "lafleur", sans-serif;
+}
+
+
+.site-header, .site-footer, .main-content {
+    padding: 25px
+
+}
+
+.site-header {
+    background-color: rgb(241, 225, 157);
+}
+
+.main-content {
+    background-color: rgb(199, 199, 199);
+}
+
+
+.site-footer {
+    background-color: rgb(50, 50, 50);
+    color: rgb(254, 255, 240);
+}
+.site-footer a {
+    color: rgb(254, 255, 240)
+}
